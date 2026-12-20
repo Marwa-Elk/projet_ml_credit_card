@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "c_fn": 5,
+  "c_fp": 1,
+  "final": {
+    "family": "rf",
+    "family_label": "Forêt aléatoire",
+    "params": {
+      "clf__max_depth": 8,
+      "clf__min_samples_leaf": 5
+    },
+    "with_engineered": true,
+    "drop": [
+      "SEX",
+      "AGE",
+      "MARRIAGE"
+    ],
+    "threshold": 0.42000000000000004,
+    "thresholds_by_ratio": {
+      "1": 0.78,
+      "2": 0.61,
+      "5": 0.42000000000000004,
+      "10": 0.25
+    }
+  },
+  "comparator_lr": {
+    "family": "lr",
+    "params": {
+      "clf__C": 0.001
+    },
+    "with_engineered": true,
+    "drop": [],
+    "threshold": 0.42000000000000004
+  }
+}

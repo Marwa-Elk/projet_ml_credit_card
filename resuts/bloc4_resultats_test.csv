@@ -1,0 +1,6 @@
+,accuracy,precision,recall,f1,pr_auc,roc_auc,cost
+Classe majoritaire,0.7788,0.0,0.0,0.0,0.2212,0.5,1.1058
+Tout refuser,0.2212,0.2212,1.0,0.3622,0.2212,0.5,0.7788
+Règle PAY_1 >= 1,0.7782,0.4985,0.4974,0.4979,0.3591,0.6776,0.6665
+Régression logistique,0.7062,0.4004,0.6601,0.4984,0.5018,0.7443,0.5945
+Forêt aléatoire (modèle final),0.702,0.3992,0.688,0.5053,0.555,0.7759,0.574
